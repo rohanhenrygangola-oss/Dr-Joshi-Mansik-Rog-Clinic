@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. Raj Sharma | Psychiatrist</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+
+body{background:#f5f9ff;color:#333;}
+
+header{
+background:linear-gradient(135deg,#0a66c2,#4facfe);
+color:white;
+text-align:center;
+padding:80px 20px;
+}
+
+header h1{font-size:40px;}
+header p{margin:10px 0;font-size:18px;}
+
+.btn{
+background:white;
+color:#0a66c2;
+padding:12px 25px;
+border-radius:30px;
+display:inline-block;
+margin-top:15px;
+text-decoration:none;
+font-weight:500;
+}
+
+section{padding:60px 20px;max-width:1000px;margin:auto;}
+
+h2{text-align:center;margin-bottom:30px;color:#0a66c2;}
+
+.card{
+background:white;
+padding:25px;
+margin:15px 0;
+border-radius:15px;
+box-shadow:0 10px 30px rgba(0,0,0,0.05);
+transition:0.3s;
+}
+
+.card:hover{transform:translateY(-5px);}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.service-box{
+background:white;
+padding:20px;
+border-radius:12px;
+text-align:center;
+box-shadow:0 5px 20px rgba(0,0,0,0.05);
+}
+
+.review{
+font-style:italic;
+}
+
+footer{
+background:#0a66c2;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Dr. Raj Sharma</h1>
+<p>Consultant Psychiatrist</p>
+<p>Confidential & Professional Mental Health Care</p>
+<a href="#" class="btn">Book Appointment</a>
+</header>
+
+<section>
+<h2>About Doctor</h2>
+<div class="card">
+Dr. Raj Sharma is an experienced psychiatrist helping patients with anxiety, depression, stress, and emotional well-being with a patient-first approach.
+</div>
+</section>
+
+<section>
+<h2>Our Services</h2>
+<div class="services">
+<div class="service-box">Anxiety Treatment</div>
+<div class="service-box">Depression Care</div>
+<div class="service-box">Stress Management</div>
+<div class="service-box">Sleep Disorders</div>
+<div class="service-box">Counseling</div>
+</div>
+</section>
+
+<section>
+<h2>Why Choose Us</h2>
+<div class="card">
+✔ 100% Confidential Consultation<br><br>
+✔ Experienced & Professional Care<br><br>
+✔ Comfortable & Friendly Environment<br><br>
+✔ Easy Appointment Booking
+</div>
+</section>
+
+<section>
+<h2>Patient Reviews</h2>
+<div class="card review">
+“Doctor is very understanding and helpful. Highly recommended!”
+</div>
+<div class="card review">
+“Great experience, felt comfortable discussing my issues.”
+</div>
+</section>
+
+<section>
+<h2>Contact</h2>
+<div class="card">
+📍 Your Clinic Address<br><br>
+📞 9876543210<br><br>
+🟢 WhatsApp Available
+</div>
+</section>
+
+<footer>
+© 2026 Dr. Raj Sharma Clinic
+</footer>
+
+</body>
+</html>
